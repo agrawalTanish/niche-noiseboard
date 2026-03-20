@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niche Noiseboard - Free Sound Collection</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🎵 Niche Noiseboard 🔊</h1>
+            <p class="tagline">Click. Play. Giggle. Repeat.</p>
+            
+            <div class="controls">
+                <div class="search-container">
+                    <input type="text" id="search" placeholder="🔍 Search sounds...">
+                </div>
+                <div class="filter-container">
+                    <select id="category-filter">
+                        <option value="all">All Categories</option>
+                        <option value="internet">Internet Culture</option>
+                        <option value="retro">Retro Tech</option>
+                        <option value="cartoon">Cartoon</option>
+                        <option value="gaming">Gaming</option>
+                        <option value="asmr">ASMR</option>
+                        <option value="memes">Memes</option>
+                        <option value="animals">Animals</option>
+                        <option value="instruments">Instruments</option>
+                    </select>
+                </div>
+                <button id="toggle-favorites" class="btn">⭐ Show Favorites</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="sound-grid" id="sound-grid">
+            <!-- Sounds will be dynamically inserted here -->
+        </div>
+    </main>
+
+    <div class="ad-container container">
+        <div class="banner-ad">
+            <!-- Ad placeholder - replace with actual ad code -->
+            <p>Advertisement</p>
+            <img src="https://via.placeholder.com/728x90?text=Your+Ad+Here" alt="Advertisement">
+        </div>
+    </div>
+
+    <footer class="container">
+        <div class="footer-content">
+            <p>Made with ❤️ and 🔊 for fun! Share with your friends!</p>
+        </div>
+    </footer>
+
+    <!-- Share Modal -->
+    <div id="share-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>🔗 Share This Sound</h2>
+            <p>Copy the link below to share with friends:</p>
+            <div class="share-input">
+                <input type="text" id="share-url" readonly>
+                <button id="copy-btn" class="btn">📋 Copy</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
